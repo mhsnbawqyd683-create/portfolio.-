@@ -1,0 +1,257 @@
+
+
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>باوقيد - قطع غيار السيارات</title>
+  <link rel="stylesheet" href="style.css">
+  
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial;
+      direction: rtl;
+      background: #f5f5f5;
+    }
+
+   header {
+      background: #2f407a;
+      color: rgb(235, 222, 222);
+      padding: 15px;header {
+      background: #2f407a;
+      color: rgb(235, 222, 222);
+      padding: 15px;
+      text-align: center;
+    }
+      text-align: center;
+    }
+
+    nav {
+      background: #cccaca;
+      padding: 10px;
+      text-align: center;
+    }
+
+    nav a {
+      color: rgb(17, 10, 71);
+      margin: 10px;
+      text-decoration: none;
+    }
+
+    .search {
+      text-align: center;
+      margin: 20px;
+    }
+
+    .search input {
+      padding: 10px;
+      width: 60%;
+    }
+      .search{
+      color: rgb(215, 213, 226);
+      margin: 10px;
+      text-decoration: none;
+ background: #c8bebe;
+      padding: 10px;
+      text-align: center;
+      
+
+    }
+
+    .products {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      background: rgb(52, 40, 87);
+      width: 200px;
+      margin: 10px;
+      padding: 10px;
+      text-align: center;
+      border-radius: 10px;
+      color: #cccaca;
+    }
+
+    .card img {
+      width: 100%;
+      color: #cccaca;
+    }
+
+    footer {
+      background: #321656;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      margin-top: 20px;
+    }
+    .close-btn {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+
+    background: red;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+.hllo1{
+
+  margin: 10px;
+}
+.mhsn{
+  color: rgb(28, 31, 93);
+  margin-bottom:1px ;
+  padding: 10px;
+  background-color: #c8bebe;
+}
+  </style>
+</head>
+
+<body>
+    
+
+<header>
+  
+    <h1>🚗 متجر باوقيد لبيع قطع غيار</h1>
+</header>
+
+<nav>
+  <a href="hello.html">الرئيسية</a>
+  <a href="index.html">قطع الغيار</a>
+  <a href="hello11.html">تواصل معنا</a>
+  <a href="mhsn.html">من نحنا</a>
+
+</nav>
+ 
+<div class="search">
+  <a href="photo_2026-04-16_15-27-27.jpg">TOYOTA</a>
+  <a href="photo_2026-04-16_15-27-31.jpg">HYUNDAI</a>
+  <a href="photo_2026-04-16_15-27-22.jpg">B M W </a>
+  <a href="photo_2026-04-16_15-27-36.jpg">NISSAN</a>
+</div>
+
+<section class="products">
+  <div class="card">
+    <a href="photo_2026-04-14_15-32-24.jpg" target="_blank">
+    <img src="photo_2026-04-14_15-32-24.jpg" onclick="openlmage(this.src)">
+    </a>
+    <h3>زيت سكان</h3><hr>
+    <P>الشركة : اس اي ديلكو </P>
+    <P>حبة</P>
+    <p>السعر: 7000 ريال يمني</p>
+  </div>
+
+  <div class="card">
+    <a href="photo_2026-04-14_15-24-14.jpg" target="_blank">
+
+
+    <img src="photo_2026-04-14_15-24-14.jpg">
+    </a>
+    <h3>بطاريه سياره</h3><hr>
+    <P> النوع : 50 امبير </P>
+    <P>الشركة : كوري</P>
+    <P>حبة</P>
+    <p>السعر: 58000ريال يمني</p>
+
+
+  </div>
+  <div class="card">
+    <a href="photo_2026-04-15_19-33-50.jpg" target="_blank">
+      <img src="photo_2026-04-15_19-33-50.jpg">
+
+    </a>
+    <h3>بخاخ صداء</h3><hr>
+    <P>الشركة : BK</P>
+    <P>حبة</P>
+    <p>السعر: 3000 ريال يمني</p>
+  </div>
+
+  <div class="card">
+    <a href="photo_2026-04-14_15-38-14 (2).jpg" target="_blank">
+    <img src="photo_2026-04-14_15-38-14 (2).jpg"></a>
+    <h3>مساعدات</h3><hr>
+    <P> السيارة : امامي شاص 2025</P>
+    <P> ألشركة : وكالة </P>
+    <P> حبة</P>
+    <p>السعر: 70000 ريال يمني</p>
+  </div>
+</section><br>
+<header>
+  <h1>صفحة تفاصيل القطعة</h1>
+</header>
+<div class="hero">
+  
+  
+
+<div class="text-box">
+<h2>بلاكات</h2>
+<P> الشركة: وكالة</P>
+<P>السعر :3500 ريال</P>
+
+</div><hr>
+
+
+</div> <hr>
+<div class="hert">
+
+ <div class="text-box">
+  
+  <h5> بخاخ صداء </h5>
+  <P>الشركة : BK</P>
+  <P>السعر : 3000 ريال</P>
+
+</div>
+</div>
+<div class="herl">
+
+ <div class="text-box">
+  
+  <h5> بخاخ صداء </h5>
+  <P>الشركة : BK</P>
+  <P>السعر : 3000 ريال</P>
+
+</div>
+</div>
+
+
+  
+  </div>
+  <footer><br>
+  <header>
+    <div>
+    <h1>تواصل معنا  
+      التجزئة
+    </h1>
+  </header>
+  <div class="mhsn">
+  <p>📞05203617    </p>
+  <P>📞203617</P>
+  </div>
+<header>
+  <h1>تواصل معنا جملة </h1>
+</header>
+<div class="mhsn">
+  <P>📞203153</P>
+  <P>📞203996</P>
+</div>
+
+</footer>
+<script src="hello.js"></script>
+
+<div id="imageBox">
+    
+    
+    
+  <img id="bigImage">
+
+</div>
+
+<script src="hello.js"></script>
+</body>
+</html>

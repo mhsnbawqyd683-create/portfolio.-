@@ -1,0 +1,100 @@
+.hero {
+    height: 300px;
+    background-image: url("photo_2026-04-15_19-33-42.jpg"); /* حط رابط صورتك */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-start;
+    padding: 20px;
+
+    color: rgb(244, 239, 239);
+    font-size: 30px;
+
+
+}
+text-box{
+    background:rgba(red, green, blue, alpha) ;
+    padding: 10px 15px ;
+    border-radius: 8px;
+}
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+}
+
+@media (max-width: 768px) {
+
+    .hero {
+        height: 200px;
+        font-size: 18px;
+        padding: 10px;
+    }
+
+    .search-box input {
+        width: 90%;
+    }
+
+    .card img {
+        height: 120px;
+    }
+
+    header h1 {
+        font-size: 18px;
+    }
+}
+img {
+    max-width: 100%;
+    height: auto;
+}
+button {
+    width: 100%;
+    font-size: 16px;
+}
+#imageBox {
+    cursor: pointer;
+}
+
+#imageBox img {
+    cursor: default;
+}
+br{
+    color: azure;
+}
+.hert {
+    height: 300px;
+    background-image: url("photo_2026-04-15_19-33-50.jpg"); /* حط رابط صورتك */
+    background-size: cover;
+    background-position:center ;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-start;
+    align-content: center;
+
+    color: rgb(229, 230, 224);
+    font-size: 30px;
+    background-color: rgb(16, 16, 7);
+    justify-content: space-between;
+}
+.herl {
+    height: 300px;
+    background-image: url("photo_2026-04-16_14-08-12.jpg"); /* حط رابط صورتك */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-start;
+    padding: 20px;
+
+    color: rgb(244, 239, 239);
+    font-size: 30px;
+
+
+}
